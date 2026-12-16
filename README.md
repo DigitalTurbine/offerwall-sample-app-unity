@@ -19,11 +19,11 @@ Table of contents
     - [License](#license)
 
 # Prerequisites
-* Unity Editor version 2022.3 LTS
-* Android 4.1 (API level 16)+ (when building for Android)
+* Unity Editor version 6000.0 LTS (6000.0.65f1)
+* Android 6.0 (API level 23)+ (when building for Android)
 * iOS 9.0+ (when building for iOS). **Note** that Offers will only be rendered on devices running iOS 13.4 or higher
 
-*This app is developed using Unity Editor 2022.3 LTS
+*This app is developed using Unity Editor 6000.0 LTS (6000.0.65f1)
 
 # Project Setup
 
